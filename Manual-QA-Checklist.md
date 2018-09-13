@@ -53,7 +53,7 @@
 1. Click into the unicode field, and delete the existing code. A question mark should be displayed next to the field label, and in the table.
 1. Try to type the letter 'g'. Nothing should be displayed.
 1. Type the string '1f3f0'. A castle should be displayed to the left of the field label and in the table.
-1. Delete the current string in the shortcode field. Type ':castle:'.
+1. Delete the current string in the shortcode field. Type ':european_castle:'.
 1. Delete the current string in the status text field. Type 'Working in a castle'. The text should have updated in the table to left.
 1. Close the preferences window.
 1. Click the menubar icon, there should now be a status shown with the castle icon and the 'Working in a castle' text. Click it.
